@@ -42,8 +42,11 @@ entities = st.number_input(
 points = st.number_input(
     "Adjusted Function Points", min_value=1, value=200
 )
-
-language = st.selectbox("Language Category", [1, 2, 3])
+language = st.selectbox(
+    "Language Category",
+    [1, 2, 3],
+    format_func=lambda x: f"Language Category {x}"
+)
 
 st.subheader("Cost and Duration Assumptions")
 
